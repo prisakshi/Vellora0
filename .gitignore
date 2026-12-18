@@ -1,0 +1,25 @@
+
+# Spring Boot Backend
+**/target/
+**/.idea/
+**/application.properties
+
+# React Frontend
+**/node_modules/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup file
+.gitfile-backup
